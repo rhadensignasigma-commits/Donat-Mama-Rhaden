@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mama Rhaden Donat</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI',sans-serif;
+        }
+
+        html{
+            scroll-behavior:smooth;
+        }
+
+        body{
+            background:#fcf8f2;
+            color:#4a3728;
+        }
+
+        header{
+            background:white;
+            padding:20px 10%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            box-shadow:0 4px 10px rgba(0,0,0,0.08);
+            position:sticky;
+            top:0;
+        }
+
+        .logo{
+            font-size:30px;
+            font-weight:bold;
+            color:#6f4e37;
+        }
+
+        .logo span{
+            color:#f4b41a;
+        }
+
+        nav a{
+            text-decoration:none;
+            color:#4a3728;
+            margin-left:25px;
+            font-weight:600;
+        }
+
+        nav a:hover{
+            color:#f4b41a;
+        }
+
+        .hero{
+            background:linear-gradient(135deg,#6f4e37,#4a3728);
+            color:white;
+            padding:80px 10%;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            gap:40px;
+            flex-wrap:wrap;
+        }
+
+        .hero-text{
+            flex:1;
+            min-width:300px;
+        }
+
+        .hero-text h1{
+            font-size:50px;
+            margin-bottom:20px;
+        }
+
+        .hero-text p{
+            font-size:18px;
+            color:#f3e9dc;
+            margin-bottom:30px;
+        }
+
+        .btn{
+            display:inline-block;
+            background:#f4b41a;
+            color:#4a3728;
+            padding:14px 30px;
+            border-radius:30px;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        .btn:hover{
+            background:#e0a115;
+        }
+
+        .hero img{
+            width:400px;
+            max-width:100%;
+            border-radius:25px;
+            box-shadow:0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .menu{
+            padding:70px 10%;
+            text-align:center;
+        }
+
+        .menu h2{
+            font-size:40px;
+            margin-bottom:50px;
+        }
+
+        .menu h2::after{
+            content:'';
+            display:block;
+            width:80px;
+            height:4px;
+            background:#f4b41a;
+            margin:10px auto;
+            border-radius:5px;
+        }
+
+        .grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+            gap:30px;
+        }
+
+        .card{
+            background:white;
+            border-radius:20px;
+            overflow:hidden;
+            box-shadow:0 10px 20px rgba(0,0,0,0.08);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card img{
+            width:100%;
+            height:300px;
+            object-fit:cover;
+        }
+
+        .card-content{
+            padding:25px;
+            text-align:left;
+        }
+
+        .card-content h3{
+            font-size:28px;
+            margin-bottom:10px;
+        }
+
+        .price{
+            color:#f4b41a;
+            font-size:22px;
+            font-weight:bold;
+            margin-bottom:15px;
+        }
+
+        .contact{
+            background:white;
+            padding:70px 10%;
+            text-align:center;
+        }
+
+        .contact h2{
+            margin-bottom:20px;
+            font-size:38px;
+        }
+
+        .contact p{
+            font-size:18px;
+            margin-bottom:20px;
+        }
+
+        footer{
+            background:#4a3728;
+            color:white;
+            text-align:center;
+            padding:30px;
+        }
+
+        @media(max-width:768px){
+            header{
+                flex-direction:column;
+                gap:15px;
+            }
+
+            .hero-text h1{
+                font-size:36px;
+            }
+
+            .hero{
+                text-align:center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Mama Rhaden <span>Donat</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+
+    <div class="hero-text">
+        <h1>Donat Empuk dengan Topping Melimpah</h1>
+
+        <p>
+            Mama Rhaden Donat menghadirkan donat homemade yang lembut,
+            dibuat setiap hari dengan topping coklat meses premium
+            dan keju parut yang melimpah.
+        </p>
+
+        <a class="btn"
+        href="https://wa.me/6289612990744?text=Halo%20Mama%20Rhaden%20Donat,%20saya%20ingin%20memesan%20donat."
+        target="_blank">
+            Pesan Sekarang
+        </a>
+    </div>
+
+    <!-- Ganti dengan foto donat favorit -->
+    <img src="donat-coklat.jpg" alt="Mama Rhaden Donat">
+
+</section>
+
+<section class="menu" id="menu">
+
+    <h2>Menu Andalan Kami</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <!-- Foto donat coklat -->
+            <img src="donat-coklat.jpg" alt="Donat Coklat">
+
+            <div class="card-content">
+                <h3>Donat Coklat</h3>
+
+                <div class="price">Rp 10.000 / pcs</div>
+
+                <p>
+                    Donat lembut dengan lapisan coklat yang lumer
+                    serta taburan meses coklat yang melimpah.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <!-- Foto donat keju -->
+            <img src="donat-keju.jpg" alt="Donat Keju">
+
+            <div class="card-content">
+                <h3>Donat Keju</h3>
+
+                <div class="price">Rp 10.000 / pcs</div>
+
+                <p>
+                    Donat homemade dengan topping krim dan keju
+                    parut yang gurih serta melimpah.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact" id="kontak">
+
+    <h2>Hubungi Kami</h2>
+
+    <p>📞 0896-1299-0744</p>
+
+    <p>Siap menerima pesanan untuk acara keluarga, ulang tahun, arisan, maupun cemilan sehari-hari.</p>
+
+    <a class="btn"
+    href="https://wa.me/6289612990744?text=Halo%20Mama%20Rhaden%20Donat,%20saya%20ingin%20memesan%20donat."
+    target="_blank">
+        Chat WhatsApp
+    </a>
+
+</section>
+
+<footer>
+    <p>© 2026 Mama Rhaden Donat. Semua Hak Dilindungi.</p>
+    <p>Dibuat dengan ❤️ untuk pecinta donat.</p>
+</footer>
+
+</body>
+</html>
+   <div class="card">
+                <div class="card-img img-mix"></div>
+                <div class="card-content">
+                    <h3>Choco-Cheese Supreme</h3>
+                    <p class="price">Rp 12.000 / pcs</p>
+                    <p>Pilihan terbaik untuk Anda yang menginginkan keduanya. Setengah coklat premium, setengah keju gurih.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 ChocoCheese Donuts. Semua Hak Dilindungi.</p>
+        <p style="font-size: 12px; margin-top: 5px; color: #a89485;">Dibuat dengan ❤️ untuk pecinta donat.</p>
+    </footer>
+
+</body>
+</html>
